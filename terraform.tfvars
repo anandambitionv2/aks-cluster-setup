@@ -90,6 +90,7 @@ aks_clusters = {
     resource_group_name = "aks-rg"
     dns_prefix          = "aks-cluster-fluxcd-legacy"
     identity_type       = "SystemAssigned"
+    workload_identity_enabled = true
     node_provisioning_profile = {
       mode = "Manual"
     }
